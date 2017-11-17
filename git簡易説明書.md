@@ -1,5 +1,5 @@
 ## gitについて
-Qiitaにて記事作成中
+[ここ](https://qiita.com/mogumannto/private/d7db32a029a2aac3344c)を参考に学習(記事は随時更新中)
 
 ## gitの取扱について
 * `commit`は細かくするほうがあとで`reset`で戻れるため良い
