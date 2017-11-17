@@ -7,8 +7,10 @@
 ```
 ドライブのシステム開発→内部設計→DBより「DB.zip」をDLしてきて
 解凍したものbin→Debugの直下に配置
-```
 
+```
+学校以外の環境で作業する場合は
+[ここから](https://www.microsoft.com/ja-jp/download/details.aspx?id=13255)「AccessDatabaseEngine.exe」をダウンロードしてインストール
 ***
 
 ####### 更新・お知らせ #######
